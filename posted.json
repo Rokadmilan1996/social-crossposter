@@ -35,5 +35,15 @@
   "error": "Instagram upload failed",
   "link": "https://www.instagram.com/reel/DhN3PBkNqd3/",
   "tries": 2
+ },
+ "history/short-20261221-2138/facebook": {
+  "at": "2026-12-21T21:39:36.894737+00:00",
+  "done": true,
+  "link": "https://www.facebook.com/reel/2188593468694360",
+  "tries": 1
+ },
+ "history/short-20261221-2138/instagram": {
+  "error": "no Instagram account linked to Page 'History Unsolved'",
+  "tries": 1
  }
 }
