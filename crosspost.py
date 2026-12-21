@@ -90,7 +90,12 @@ def caption(meta, ch, fb=False):
 
 
 def page_for(user_token, page_name):
-    """(page_id, page_token, ig_user_id) for the Page with this name."""
+    """(page_id, page_token, ig_user_id) for the Page with this name.
+    Works with a Page token of that Page (never expires) or with a user token."""
+    me = requests.get(f"{GRAPH}/me", timeout=60, params={
+        "fields": "id,name,instagram_business_account", "access_token": user_token}).json()
+    if me.get("name", "").strip().lower() == page_name.lower():          # it is a Page token
+        return me["id"], user_token, (me.get("instagram_business_account") or {}).get("id")
     acc = requests.get(f"{GRAPH}/me/accounts", timeout=60, params={
         "fields": "id,name,access_token,instagram_business_account", "limit": 100,
         "access_token": user_token}).json()
@@ -167,7 +172,7 @@ def facebook_reel(video, meta, ch, pid, page_token):
 
 
 def main():
-    token = os.getenv("META_USER_TOKEN", "").strip()
+    default_token = os.getenv("META_USER_TOKEN", "").strip()
     dry = os.getenv("DRY_RUN", "") == "1"
     posted = load_posted()
     start_at = CONFIG["start_at"]
@@ -187,10 +192,8 @@ def main():
     if not work:
         log("Nothing new to post.")
         return
-    if not token and not dry:
-        log("META_USER_TOKEN not set yet - nothing posted. Waiting for:",
-            ", ".join(sorted({f"{k}/{r['tag_name']}/{p}" for k, _, r, p in work})))
-        return
+    def token_for(ch):
+        return os.getenv(ch.get("token_env", ""), "").strip() or default_token
     pages = {}
     for key, ch, rel, plat in work:
         rid = f"{key}/{rel['tag_name']}/{plat}"
@@ -202,6 +205,10 @@ def main():
         meta = parse_upload_text(requests.get(assets["upload_text.txt"], timeout=60).text)
         if dry:
             log("  DRY RUN caption:\n" + caption(meta, ch, fb=(plat == "facebook")))
+            continue
+        token = token_for(ch)
+        if not token:
+            log(f"  no token yet ({ch.get('token_env')} / META_USER_TOKEN) - not posted, will try later")
             continue
         rec = posted.setdefault(rid, {})
         rec["tries"] = rec.get("tries", 0) + 1

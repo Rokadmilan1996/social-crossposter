@@ -26,6 +26,8 @@ jobs:
       - name: Cross-post new Shorts
         env:
           META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
+          HISTORY_PAGE_TOKEN: ${{ secrets.HISTORY_PAGE_TOKEN }}
+          BEYOND_PAGE_TOKEN: ${{ secrets.BEYOND_PAGE_TOKEN }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           DRY_RUN: ${{ github.event.inputs.dry_run || '0' }}
         run: python crosspost.py
