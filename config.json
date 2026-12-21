@@ -1,0 +1,27 @@
+{
+  "start_at": "2026-12-21T06:00:00Z",
+  "channels": {
+    "history": {
+      "enabled": true,
+      "repo": "Rokadmilan1996/history-unsolved",
+      "name": "History Unsolved",
+      "page_name": "History Unsolved",
+      "instagram": "historyunsolvedofficial",
+      "youtube": "https://www.youtube.com/@thehistoryunsolved1",
+      "follow_line": "for a new history mystery every day 🔍",
+      "base_tags": ["history", "historyfacts", "mystery", "unsolvedmysteries", "didyouknow", "reels"],
+      "platforms": ["instagram", "facebook"]
+    },
+    "beyond": {
+      "enabled": true,
+      "repo": "Rokadmilan1996/beyond-the-stars",
+      "name": "Beyond The Stars",
+      "page_name": "Beyond The Stars",
+      "instagram": "thebeyondthestars",
+      "youtube": "https://www.youtube.com/@TheBeyondtheStars",
+      "follow_line": "for a new space fact every day 🚀",
+      "base_tags": ["space", "spacefacts", "astronomy", "universe", "nasa", "reels"],
+      "platforms": ["instagram", "facebook"]
+    }
+  }
+}

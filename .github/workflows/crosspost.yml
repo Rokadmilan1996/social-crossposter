@@ -1,0 +1,37 @@
+name: Cross-post Shorts to Instagram and Facebook
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "1 = only show captions, post nothing"
+        required: false
+        default: "0"
+permissions:
+  contents: write
+concurrency:
+  group: crosspost
+  cancel-in-progress: false
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Cross-post new Shorts
+        env:
+          META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || '0' }}
+        run: python crosspost.py
+      - name: Remember what was posted
+        run: |
+          git config user.name "crossposter-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add posted.json
+          git diff --cached --quiet || (git commit -m "Update posted list" && git pull --rebase && git push)
