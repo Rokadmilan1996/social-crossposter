@@ -189,6 +189,20 @@ def main():
                 if rec.get("done") or rec.get("tries", 0) >= MAX_TRIES:
                     continue
                 work.append((key, ch, rel, plat))
+    if dry:   # read-only token check, never prints the token
+        for key, ch in CONFIG["channels"].items():
+            if not ch.get("enabled"):
+                continue
+            tok = os.getenv(ch.get("token_env", ""), "").strip() or default_token
+            if not tok:
+                log(f"TOKEN CHECK {key}: no token")
+                continue
+            try:
+                pid, ptok, ig = page_for(tok, ch["page_name"])
+                log(f"TOKEN CHECK {key}: page OK ({ch['page_name']}), page token {'OK' if ptok else 'MISSING'}, "
+                    f"Instagram {'linked' if ig else 'NOT linked'}")
+            except Exception as e:
+                log(f"TOKEN CHECK {key}: FAILED - {e}")
     if not work:
         log("Nothing new to post.")
         return
