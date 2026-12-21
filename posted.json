@@ -18,7 +18,10 @@
   "tries": 1
  },
  "history/short-20261221-1536/instagram": {
+  "at": "2026-12-21T16:04:24.641736+00:00",
+  "done": true,
   "error": "Instagram upload failed",
-  "tries": 1
+  "link": "https://www.instagram.com/reel/DhN3PBkNqd3/",
+  "tries": 2
  }
 }
