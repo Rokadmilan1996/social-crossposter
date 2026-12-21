@@ -107,7 +107,7 @@ def page_for(user_token, page_name):
     raise RuntimeError(f"Page '{page_name}' not found for this token (select it when granting the app)")
 
 
-def instagram_post(video, meta, ch, ig, page_token, user_token):
+def instagram_post(video, meta, ch, ig, page_token, user_token, video_url=None):
     size = video.stat().st_size
     up, cid = {}, None
     for attempt in range(2):
@@ -126,6 +126,16 @@ def instagram_post(video, meta, ch, ig, page_token, user_token):
             break
         log(f"  Instagram upload failed (try {attempt + 1}):", str(up)[:300])
         time.sleep(30)
+    if not up.get("success") and video_url:
+        # last way: Instagram downloads the video itself from the GitHub release
+        real = requests.head(video_url, allow_redirects=True, timeout=60).url
+        r = requests.post(f"{GRAPH}/{ig}/media", timeout=60, data={
+            "media_type": "REELS", "video_url": real, "caption": caption(meta, ch),
+            "share_to_feed": "true", "is_ai_generated": "true", "access_token": page_token}).json()
+        cid = r.get("id")
+        log("  Instagram try 3 (video_url):", "container OK" if cid else str(r)[:300])
+        if cid:
+            up = {"success": True}
     if not up.get("success"):
         raise RuntimeError("Instagram upload failed")
     for _ in range(60):
@@ -240,7 +250,7 @@ def main():
                 if plat == "instagram":
                     if not ig:
                         raise RuntimeError(f"no Instagram account linked to Page '{ch['page_name']}'")
-                    link = instagram_post(video, meta, ch, ig, ptok, token)
+                    link = instagram_post(video, meta, ch, ig, ptok, token, assets["video.mp4"])
                 else:
                     link = facebook_reel(video, meta, ch, pid, ptok)
             rec.update(done=True, link=link, at=datetime.now(timezone.utc).isoformat())
