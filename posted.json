@@ -10,5 +10,15 @@
   "done": true,
   "link": "https://www.instagram.com/reel/DhNpDOPxgdR/",
   "tries": 1
+ },
+ "history/short-20261221-1536/facebook": {
+  "at": "2026-12-21T16:00:28.161440+00:00",
+  "done": true,
+  "link": "https://www.facebook.com/reel/4338149586317198",
+  "tries": 1
+ },
+ "history/short-20261221-1536/instagram": {
+  "error": "Instagram upload failed",
+  "tries": 1
  }
 }
