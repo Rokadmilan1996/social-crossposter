@@ -211,6 +211,15 @@ def main():
                 pid, ptok, ig = page_for(tok, ch["page_name"])
                 log(f"TOKEN CHECK {key}: page OK ({ch['page_name']}), page token {'OK' if ptok else 'MISSING'}, "
                     f"Instagram {'linked' if ig else 'NOT linked'}")
+                d = requests.get(f"{GRAPH}/{pid}", timeout=60, params={
+                    "fields": "instagram_business_account{username},connected_instagram_account{username}",
+                    "access_token": ptok}).json()
+                log(f"  page fields: {str(d)[:300]}")
+                ig_id = ch.get("ig_id")
+                if ig_id:
+                    d2 = requests.get(f"{GRAPH}/{ig_id}", timeout=60, params={
+                        "fields": "username", "access_token": ptok}).json()
+                    log(f"  instagram {ig_id}: {str(d2)[:300]}")
             except Exception as e:
                 log(f"TOKEN CHECK {key}: FAILED - {e}")
     if not work:
