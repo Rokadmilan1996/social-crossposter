@@ -181,8 +181,8 @@ def main():
         if not ch.get("enabled"):
             continue
         rels = gh_get(f"{GH}/repos/{ch['repo']}/releases", params={"per_page": 10})
-        for rel in sorted(rels, key=lambda r: r["created_at"]):
-            if not rel["tag_name"].startswith("short-") or rel["created_at"] < start_at:
+        for rel in sorted(rels, key=lambda r: r.get("published_at") or r["created_at"]):
+            if not rel["tag_name"].startswith("short-") or (rel.get("published_at") or rel["created_at"]) < start_at:
                 continue
             for plat in ch["platforms"]:
                 rec = posted.get(f"{key}/{rel['tag_name']}/{plat}", {})
