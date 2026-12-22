@@ -23,6 +23,12 @@
   "link": "https://www.instagram.com/reel/DhOEvRuPXo3/",
   "tries": 1
  },
+ "beyond/short-20261222-1709/facebook": {
+  "at": "2026-12-22T18:09:18.475782+00:00",
+  "done": true,
+  "link": "https://www.facebook.com/reel/1601356151752286",
+  "tries": 1
+ },
  "history/short-20261221-1536/facebook": {
   "at": "2026-12-21T16:00:28.161440+00:00",
   "done": true,
@@ -45,5 +51,11 @@
  "history/short-20261221-2138/instagram": {
   "error": "no Instagram account linked to Page 'History Unsolved'",
   "tries": 2
+ },
+ "history/short-20261222-1619/facebook": {
+  "at": "2026-12-22T18:09:04.742722+00:00",
+  "done": true,
+  "link": "https://www.facebook.com/reel/1716033720101150",
+  "tries": 1
  }
 }
