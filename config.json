@@ -18,11 +18,11 @@
         "reels"
       ],
       "platforms": [
-        "instagram",
         "facebook"
       ],
       "token_env": "HISTORY_PAGE_TOKEN",
-      "ig_id": "17841467274157872"
+      "ig_id": "17841467274157872",
+      "instagram_paused": "suspended 22 Dec 2026 - appeal pending"
     },
     "beyond": {
       "enabled": true,
@@ -41,11 +41,11 @@
         "reels"
       ],
       "platforms": [
-        "instagram",
         "facebook"
       ],
       "token_env": "BEYOND_PAGE_TOKEN",
-      "ig_id": "17841451112537750"
+      "ig_id": "17841451112537750",
+      "instagram_paused": "suspended 22 Dec 2026 - appeal pending"
     }
   }
 }
