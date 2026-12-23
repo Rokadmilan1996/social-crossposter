@@ -55,8 +55,11 @@
   "tries": 1
  },
  "history/short-20261221-2138/instagram": {
+  "at": "2026-12-23T11:17:47.926990+00:00",
+  "done": true,
   "error": "no Instagram account linked to Page 'History Unsolved'",
-  "tries": 2
+  "link": "https://www.instagram.com/reel/DhSgDgDTY_X/",
+  "tries": 3
  },
  "history/short-20261222-1619/facebook": {
   "at": "2026-12-22T18:09:04.742722+00:00",
@@ -64,10 +67,22 @@
   "link": "https://www.facebook.com/reel/1716033720101150",
   "tries": 1
  },
+ "history/short-20261222-1619/instagram": {
+  "at": "2026-12-23T11:19:44.963749+00:00",
+  "done": true,
+  "link": "https://www.instagram.com/reel/DhSgRM5iZ5g/",
+  "tries": 1
+ },
  "history/short-20261222-2145/facebook": {
   "at": "2026-12-22T23:27:49.609599+00:00",
   "done": true,
   "link": "https://www.facebook.com/reel/1663617501380191",
+  "tries": 1
+ },
+ "history/short-20261222-2145/instagram": {
+  "at": "2026-12-23T11:22:50.847488+00:00",
+  "done": true,
+  "link": "https://www.instagram.com/reel/DhSgnYYMK2W/",
   "tries": 1
  }
 }
