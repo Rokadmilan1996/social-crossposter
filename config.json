@@ -8,7 +8,7 @@
       "page_name": "History Unsolved",
       "instagram": "historyunsolvedofficial",
       "youtube": "https://www.youtube.com/@thehistoryunsolved1",
-      "follow_line": "for a new history mystery every day \ud83d\udd0d",
+      "follow_line": "for a new history mystery every day 🔍",
       "base_tags": [
         "history",
         "historyfacts",
@@ -18,11 +18,12 @@
         "reels"
       ],
       "platforms": [
-        "facebook"
+        "facebook",
+        "instagram"
       ],
       "token_env": "HISTORY_PAGE_TOKEN",
       "ig_id": "17841467274157872",
-      "instagram_paused": "suspended 22 Dec 2026 - appeal pending"
+      "instagram_paused": "restored 23 Dec 2026 - account active, monetisation review pending"
     },
     "beyond": {
       "enabled": true,
@@ -31,7 +32,7 @@
       "page_name": "Beyond The Stars",
       "instagram": "thebeyondthestars",
       "youtube": "https://www.youtube.com/@TheBeyondtheStars",
-      "follow_line": "for a new space fact every day \ud83d\ude80",
+      "follow_line": "for a new space fact every day 🚀",
       "base_tags": [
         "space",
         "spacefacts",
