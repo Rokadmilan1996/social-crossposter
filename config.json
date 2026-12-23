@@ -30,7 +30,6 @@
       "repo": "Rokadmilan1996/beyond-the-stars",
       "name": "Beyond The Stars",
       "page_name": "Beyond The Stars",
-      "instagram": "thebeyondthestars",
       "youtube": "https://www.youtube.com/@TheBeyondtheStars",
       "follow_line": "for a new space fact every day 🚀",
       "base_tags": [
@@ -44,9 +43,7 @@
       "platforms": [
         "facebook"
       ],
-      "token_env": "BEYOND_PAGE_TOKEN",
-      "ig_id": "17841451112537750",
-      "instagram_paused": "suspended 22 Dec 2026 - appeal pending"
+      "token_env": "BEYOND_PAGE_TOKEN"
     }
   }
 }
