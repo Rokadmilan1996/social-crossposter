@@ -96,5 +96,17 @@
   "done": true,
   "link": "https://www.instagram.com/reel/DhTOyfyJisP/",
   "tries": 1
+ },
+ "history/short-20261224-0203/facebook": {
+  "at": "2026-12-24T03:36:51.245474+00:00",
+  "done": true,
+  "link": "https://www.facebook.com/reel/1183867727463216",
+  "tries": 1
+ },
+ "history/short-20261224-0203/instagram": {
+  "at": "2026-12-24T03:39:53.548561+00:00",
+  "done": true,
+  "link": "https://www.instagram.com/reel/DhUQbGSBWbm/",
+  "tries": 1
  }
 }
