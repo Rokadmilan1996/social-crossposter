@@ -108,5 +108,15 @@
   "done": true,
   "link": "https://www.instagram.com/reel/DhUQbGSBWbm/",
   "tries": 1
+ },
+ "history/short-20261224-1657/facebook": {
+  "at": "2026-12-24T17:53:09.401800+00:00",
+  "done": true,
+  "link": "https://www.facebook.com/reel/1516028600742519",
+  "tries": 1
+ },
+ "history/short-20261224-1657/instagram": {
+  "error": "no Instagram account linked to Page 'History Unsolved'",
+  "tries": 1
  }
 }
