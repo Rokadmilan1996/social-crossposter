@@ -133,7 +133,7 @@
  },
  "history/short-20261225-0730/instagram": {
   "error": "no Instagram account linked to Page 'History Unsolved'",
-  "tries": 2
+  "tries": 3
  },
  "history/short-20261225-1655/facebook": {
   "at": "2026-12-25T17:11:26.986728+00:00",
@@ -143,6 +143,6 @@
  },
  "history/short-20261225-1655/instagram": {
   "error": "no Instagram account linked to Page 'History Unsolved'",
-  "tries": 1
+  "tries": 2
  }
 }
