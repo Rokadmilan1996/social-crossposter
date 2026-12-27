@@ -57,6 +57,10 @@
  },
  "beyond/short-20261227-1401/facebook": {
   "error": "token problem: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "tries": 2
+ },
+ "beyond/short-20261227-1906/facebook": {
+  "error": "token problem: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
   "tries": 1
  },
  "history/short-20261221-1536/facebook": {
@@ -175,10 +179,18 @@
  },
  "history/short-20261227-0504/facebook": {
   "error": "token problem: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "tries": 2
+  "tries": 3
  },
  "history/short-20261227-0504/instagram": {
   "error": "token problem: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "tries": 2
+  "tries": 3
+ },
+ "history/short-20261227-1915/facebook": {
+  "error": "token problem: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "tries": 1
+ },
+ "history/short-20261227-1915/instagram": {
+  "error": "token problem: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "tries": 1
  }
 }
