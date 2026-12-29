@@ -148,7 +148,10 @@
   "tries": 1
  },
  "history/short-20261224-1657/instagram": {
-  "tries": 0
+  "at": "2026-12-29T11:16:24.995780+00:00",
+  "done": true,
+  "link": "https://www.instagram.com/reel/Dhh8pN8zM9p/",
+  "tries": 1
  },
  "history/short-20261225-0730/facebook": {
   "at": "2026-12-25T09:59:01.666803+00:00",
@@ -157,7 +160,10 @@
   "tries": 1
  },
  "history/short-20261225-0730/instagram": {
-  "tries": 0
+  "at": "2026-12-29T11:17:12.491168+00:00",
+  "done": true,
+  "link": "https://www.instagram.com/reel/Dhh8wIOKQwW/",
+  "tries": 1
  },
  "history/short-20261225-1655/facebook": {
   "at": "2026-12-25T17:11:26.986728+00:00",
@@ -166,7 +172,10 @@
   "tries": 1
  },
  "history/short-20261225-1655/instagram": {
-  "tries": 0
+  "at": "2026-12-29T11:18:02.540790+00:00",
+  "done": true,
+  "link": "https://www.instagram.com/reel/Dhh81_jqjOq/",
+  "tries": 1
  },
  "history/short-20261225-2214/facebook": {
   "at": "2026-12-26T02:31:29.084259+00:00",
@@ -175,24 +184,45 @@
   "tries": 1
  },
  "history/short-20261225-2214/instagram": {
-  "tries": 0
+  "at": "2026-12-29T11:19:55.774899+00:00",
+  "done": true,
+  "link": "https://www.instagram.com/reel/Dhh9DrHKUtS/",
+  "tries": 1
  },
  "history/short-20261227-0504/facebook": {
-  "tries": 0
+  "at": "2026-12-29T11:20:11.061950+00:00",
+  "done": true,
+  "link": "https://www.facebook.com/reel/1724468642395550",
+  "tries": 1
  },
  "history/short-20261227-0504/instagram": {
-  "tries": 0
+  "at": "2026-12-29T11:23:18.774574+00:00",
+  "done": true,
+  "link": "https://www.instagram.com/reel/Dhh9b6Qh4ba/",
+  "tries": 1
  },
  "history/short-20261227-1915/facebook": {
-  "tries": 0
+  "at": "2026-12-29T11:23:31.573671+00:00",
+  "done": true,
+  "link": "https://www.facebook.com/reel/1595959835911669",
+  "tries": 1
  },
  "history/short-20261227-1915/instagram": {
-  "tries": 0
+  "at": "2026-12-29T11:26:47.361260+00:00",
+  "done": true,
+  "link": "https://www.instagram.com/reel/Dhh90ldir9x/",
+  "tries": 1
  },
  "history/short-20261227-2324/facebook": {
-  "tries": 0
+  "at": "2026-12-29T11:27:02.832763+00:00",
+  "done": true,
+  "link": "https://www.facebook.com/reel/1184588507632605",
+  "tries": 1
  },
  "history/short-20261227-2324/instagram": {
-  "tries": 0
+  "at": "2026-12-29T11:29:00.638610+00:00",
+  "done": true,
+  "link": "https://www.instagram.com/reel/Dhh-GSZq-yI/",
+  "tries": 1
  }
 }
