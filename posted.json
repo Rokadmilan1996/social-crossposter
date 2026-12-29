@@ -78,9 +78,8 @@
  "history/short-20261221-1536/instagram": {
   "at": "2026-12-21T16:04:24.641736+00:00",
   "done": true,
-  "error": "Instagram upload failed",
   "link": "https://www.instagram.com/reel/DhN3PBkNqd3/",
-  "tries": 2
+  "tries": 0
  },
  "history/short-20261221-2138/facebook": {
   "at": "2026-12-21T21:39:36.894737+00:00",
@@ -91,9 +90,8 @@
  "history/short-20261221-2138/instagram": {
   "at": "2026-12-23T11:17:47.926990+00:00",
   "done": true,
-  "error": "no Instagram account linked to Page 'History Unsolved'",
   "link": "https://www.instagram.com/reel/DhSgDgDTY_X/",
-  "tries": 3
+  "tries": 0
  },
  "history/short-20261222-1619/facebook": {
   "at": "2026-12-22T18:09:04.742722+00:00",
@@ -150,8 +148,7 @@
   "tries": 1
  },
  "history/short-20261224-1657/instagram": {
-  "error": "no Instagram account linked to Page 'History Unsolved'",
-  "tries": 3
+  "tries": 0
  },
  "history/short-20261225-0730/facebook": {
   "at": "2026-12-25T09:59:01.666803+00:00",
@@ -160,8 +157,7 @@
   "tries": 1
  },
  "history/short-20261225-0730/instagram": {
-  "error": "no Instagram account linked to Page 'History Unsolved'",
-  "tries": 3
+  "tries": 0
  },
  "history/short-20261225-1655/facebook": {
   "at": "2026-12-25T17:11:26.986728+00:00",
@@ -170,8 +166,7 @@
   "tries": 1
  },
  "history/short-20261225-1655/instagram": {
-  "error": "no Instagram account linked to Page 'History Unsolved'",
-  "tries": 3
+  "tries": 0
  },
  "history/short-20261225-2214/facebook": {
   "at": "2026-12-26T02:31:29.084259+00:00",
@@ -180,31 +175,24 @@
   "tries": 1
  },
  "history/short-20261225-2214/instagram": {
-  "error": "token problem: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "tries": 3
+  "tries": 0
  },
  "history/short-20261227-0504/facebook": {
-  "error": "token problem: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "tries": 3
+  "tries": 0
  },
  "history/short-20261227-0504/instagram": {
-  "error": "token problem: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "tries": 3
+  "tries": 0
  },
  "history/short-20261227-1915/facebook": {
-  "error": "token problem: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "tries": 3
+  "tries": 0
  },
  "history/short-20261227-1915/instagram": {
-  "error": "token problem: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "tries": 3
+  "tries": 0
  },
  "history/short-20261227-2324/facebook": {
-  "error": "token problem: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "tries": 3
+  "tries": 0
  },
  "history/short-20261227-2324/instagram": {
-  "error": "token problem: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "tries": 3
+  "tries": 0
  }
 }
